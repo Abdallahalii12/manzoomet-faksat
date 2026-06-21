@@ -1,0 +1,174 @@
+/* faxes.css */
+.faxes-page {
+  min-height: 100vh;
+  background: #f3f3f3;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.faxes-header {
+  background: #ffffff;
+  border-bottom: 0.5px solid #e0e0e0;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+}
+
+.faxes-header-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.faxes-header-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.faxes-header-actions button {
+  background: none;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  color: #1a1a1a;
+}
+
+.faxes-header-actions button:hover {
+  background: #f3f3f3;
+}
+
+.faxes-content {
+  padding: 24px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.faxes-empty-text {
+  color: #6b7280;
+}
+
+.faxes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fax-card {
+  background: #ffffff;
+  border: 0.5px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+}
+
+.fax-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.fax-card-subject {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.fax-status-badge {
+  font-size: 12px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  white-space: nowrap;
+}
+
+.fax-card-description {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.fax-card-number {
+  margin: 0;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.fax-decision-section {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 0.5px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.fax-decision-success {
+  margin: 0;
+  font-size: 13px;
+  color: #16a34a;
+}
+
+.fax-decision-label {
+  display: block;
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.fax-decision-select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #ffffff;
+}
+
+.fax-warsha-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fax-warsha-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #1a1a1a;
+  cursor: pointer;
+}
+
+.fax-decision-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.fax-decision-submit {
+  align-self: flex-start;
+  padding: 8px 16px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.fax-decision-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

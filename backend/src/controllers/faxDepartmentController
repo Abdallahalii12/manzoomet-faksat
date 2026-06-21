@@ -1,0 +1,31 @@
+const { sql } = require("../config/db");
+
+// Assign fax to multiple departments
+const assignFaxToDepartments = async (req, res) => {
+  const { FaxId, Departments } = req.body;
+
+  try {
+    // optional: clear old assignments first
+    await sql.query`
+      DELETE FROM FaxDepartments
+      WHERE FaxId = ${FaxId}
+    `;
+
+    // insert new ones
+    for (let deptId of Departments) {
+      await sql.query`
+        INSERT INTO FaxDepartments (FaxId, DepartmentId)
+        VALUES (${FaxId}, ${deptId})
+      `;
+    }
+
+    res.json({ message: "Fax assigned to departments successfully" });
+
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+};
+
+module.exports = {
+  assignFaxToDepartments
+};

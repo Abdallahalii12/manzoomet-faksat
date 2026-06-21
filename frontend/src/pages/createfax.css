@@ -1,0 +1,106 @@
+/* createfax.css */
+.fax-page {
+  min-height: 100vh;
+  background: #f3f3f3;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.fax-header {
+  background: #ffffff;
+  border-bottom: 0.5px solid #e0e0e0;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+}
+
+.fax-header-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.fax-back-button {
+  background: none;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  color: #1a1a1a;
+}
+
+.fax-back-button:hover {
+  background: #f3f3f3;
+}
+
+.fax-content {
+  padding: 24px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.fax-card {
+  background: #ffffff;
+  border: 0.5px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.fax-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.fax-label {
+  display: block;
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.fax-input,
+.fax-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.fax-textarea {
+  resize: vertical;
+}
+
+.fax-success {
+  margin: 0;
+  font-size: 13px;
+  color: #16a34a;
+}
+
+.fax-error {
+  margin: 0;
+  font-size: 13px;
+  color: #dc2626;
+}
+
+.fax-submit-button {
+  width: 100%;
+  padding: 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.fax-submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
